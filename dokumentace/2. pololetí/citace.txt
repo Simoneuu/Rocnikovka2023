@@ -12,6 +12,10 @@ Obrázek 6: Příšera Cthulh. Online. Dostupné z: https://www.thecollector.com
 
 Obrázek 7: Keška. Online. Dostupné z: https://www.ervpojistovna.cz/cs/geocaching. [cit. 2024-06-05].
 
+Obrázek 8: Model čarodejnice
+
+Obrázek 9: Ukázka riggu v Blenderu https://devtalk.blender.org/t/neural-rigging-for-blender-with-rignet/19708
+
 
 
 1.1.1.1	BlenderKit
