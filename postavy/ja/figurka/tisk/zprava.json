@@ -1,0 +1,2038 @@
+{
+ "klicenka_palce_nahoru_60mm.stl": {
+  "poza": "Palce nahoru",
+  "typ": "klicenka",
+  "usmev": 0.0,
+  "parametry": {
+   "vyska_mm": 60.0,
+   "voxel_mm": 0.12,
+   "decimace": 0.35,
+   "nafouknuti_mm": 0.12,
+   "uzavreni_mm": 0.12,
+   "otevreni_mm": 0.2,
+   "zesileni_mm": 0.15,
+   "zesileni_palcu": 1.0,
+   "zesileni_nohou_mm": 0.25,
+   "ruce_meritko": 1.0,
+   "ocko": true,
+   "ocko_dira_mm": 4.5,
+   "ocko_tl_mm": 2.5,
+   "podstavec": true,
+   "podstavec_tl_mm": 2.0,
+   "podstavec_okraj_mm": 1.2
+  },
+  "kontroly": {
+   "vrcholu": 110430,
+   "hran": 331302,
+   "trojuhelniku": 220868,
+   "euler": -4,
+   "skorepin": 1,
+   "okrajove_hrany": 0,
+   "nemanifold_hrany": 0,
+   "nemanifold_vrcholy": 0,
+   "volne_vrcholy": 0,
+   "nespojite_normaly": 0,
+   "degenerovane": 0,
+   "protinajici_se_pary": 0,
+   "objem_cm3": 5.327065192836261,
+   "povrch_cm2": 32.43784605606275,
+   "rozmer_mm": [
+    22.793374301198284,
+    14.601533850976237,
+    68.96998958329449
+   ],
+   "z_min_mm": -1.5999999461971448,
+   "z_max_mm": 67.36998963709733,
+   "vodotesna": true,
+   "v_poradku": true
+  },
+  "vady": [],
+  "ocko": {
+   "v_poradku": true,
+   "volny_prumer_diry_mm": 4.5,
+   "pozadovany_prumer_mm": 4.5,
+   "tloustka_ocka_mm": 2.47
+  },
+  "podstavec": {
+   "dosedaci_plocha_mm2": 184.2,
+   "navrzena_plocha_mm2": 195.2,
+   "v_poradku": true
+  },
+  "spodek": {
+   "zarovnano_vrcholu": 436,
+   "nejvetsi_odchylka_pred_mm": 0.0337,
+   "dosedaci_plocha_mm2": 184.2,
+   "nejnizsi_bod_pod_rovinou_mm": -0.0
+  },
+  "stabilita": {
+   "teziste_mm": [
+    0.62,
+    0.65,
+    32.7
+   ],
+   "rezerva_mm": 5.45,
+   "stoji": true
+  },
+  "usazeni_na_zem_mm": -0.0,
+  "tloustka_mm": {
+   "p1": 1.024,
+   "p5": 2.088,
+   "median": 6.158,
+   "podil_pod_0_8": 0.0051,
+   "podil_pod_1_2": 0.0153,
+   "poznamka": "odhad paprskem z povrchu dovnitr; v ostrych koutech vychazi nizsi nez skutecnost"
+  },
+  "tloustka_oblasti_mm": {
+   "palec_L": {
+    "n": 1464,
+    "p10": 1.24,
+    "median": 2.85
+   },
+   "palec_P": {
+    "n": 1683,
+    "p10": 1.32,
+    "median": 3.48
+   },
+   "prsty_L": {
+    "n": 1823,
+    "p10": 1.73,
+    "median": 2.49
+   },
+   "prsty_P": {
+    "n": 1851,
+    "p10": 2.01,
+    "median": 2.7
+   },
+   "zapesti_L": {
+    "n": 1705,
+    "p10": 2.81,
+    "median": 3.79
+   },
+   "zapesti_P": {
+    "n": 1649,
+    "p10": 3.0,
+    "median": 4.08
+   },
+   "predlokti_L": {
+    "n": 6428,
+    "p10": 3.52,
+    "median": 7.88
+   },
+   "predlokti_P": {
+    "n": 8131,
+    "p10": 2.46,
+    "median": 7.64
+   },
+   "nadlokti_L": {
+    "n": 6042,
+    "p10": 4.14,
+    "median": 8.79
+   },
+   "nadlokti_P": {
+    "n": 5557,
+    "p10": 4.3,
+    "median": 8.58
+   },
+   "krk": {
+    "n": 4506,
+    "p10": 6.11,
+    "median": 10.19
+   },
+   "hlava": {
+    "n": 15787,
+    "p10": 2.46,
+    "median": 5.7
+   },
+   "stehno_L": {
+    "n": 9575,
+    "p10": 5.21,
+    "median": 8.34
+   },
+   "stehno_P": {
+    "n": 11560,
+    "p10": 4.89,
+    "median": 7.59
+   },
+   "berec_L": {
+    "n": 8476,
+    "p10": 4.33,
+    "median": 5.04
+   },
+   "berec_P": {
+    "n": 7764,
+    "p10": 4.28,
+    "median": 5.0
+   },
+   "chodidlo_L": {
+    "n": 3802,
+    "p10": 2.09,
+    "median": 4.16
+   },
+   "chodidlo_P": {
+    "n": 3846,
+    "p10": 2.13,
+    "median": 4.16
+   },
+   "trup": {
+    "n": 8781,
+    "p10": 7.63,
+    "median": 10.27
+   }
+  },
+  "vyhlazeni_podpazi": null,
+  "ruce_zmensene_v_poze": [],
+  "poznamka": "Soubor STL je posunuty tak, ze spodek lezi na z = 0; hodnoty z_min/z_max v teto zprave jsou v souradnicich postavy (podrazky na z = 0).",
+  "velikost_MB": 11.0
+ },
+ "figurka_palce_nahoru_150mm.stl": {
+  "poza": "Palce nahoru",
+  "typ": "figurka",
+  "usmev": 0.0,
+  "parametry": {
+   "vyska_mm": 150.0,
+   "voxel_mm": 0.25,
+   "decimace": 0.3,
+   "nafouknuti_mm": 0.05,
+   "uzavreni_mm": 0.15,
+   "otevreni_mm": 0.25,
+   "zesileni_mm": 0.15,
+   "zesileni_palcu": 1.0,
+   "zesileni_nohou_mm": 0.0,
+   "ruce_meritko": 1.0,
+   "ocko": false,
+   "ocko_dira_mm": 4.5,
+   "ocko_tl_mm": 2.5,
+   "podstavec": true,
+   "podstavec_tl_mm": 3.0,
+   "podstavec_okraj_mm": 5.0
+  },
+  "kontroly": {
+   "vrcholu": 129217,
+   "hran": 387657,
+   "trojuhelniku": 258438,
+   "euler": -2,
+   "skorepin": 1,
+   "okrajove_hrany": 0,
+   "nemanifold_hrany": 0,
+   "nemanifold_vrcholy": 0,
+   "volne_vrcholy": 0,
+   "nespojite_normaly": 0,
+   "degenerovane": 0,
+   "protinajici_se_pary": 0,
+   "objem_cm3": 74.21147130948869,
+   "povrch_cm2": 194.96165985816882,
+   "rozmer_mm": [
+    56.05869220045742,
+    37.54139050630469,
+    152.95487291606514
+   ],
+   "z_min_mm": -2.6000000269990737,
+   "z_max_mm": 150.3548728890661,
+   "vodotesna": true,
+   "v_poradku": true
+  },
+  "vady": [],
+  "ocko": null,
+  "podstavec": {
+   "dosedaci_plocha_mm2": 1433.0,
+   "navrzena_plocha_mm2": 1495.2,
+   "v_poradku": true
+  },
+  "spodek": {
+   "zarovnano_vrcholu": 377,
+   "nejvetsi_odchylka_pred_mm": 0.0381,
+   "dosedaci_plocha_mm2": 1433.0,
+   "nejnizsi_bod_pod_rovinou_mm": 0.0
+  },
+  "stabilita": {
+   "teziste_mm": [
+    1.5,
+    1.64,
+    81.44
+   ],
+   "rezerva_mm": 15.71,
+   "stoji": true
+  },
+  "usazeni_na_zem_mm": -0.0,
+  "tloustka_mm": {
+   "p1": 1.465,
+   "p5": 2.917,
+   "median": 14.668,
+   "podil_pod_0_8": 0.0028,
+   "podil_pod_1_2": 0.0068,
+   "poznamka": "odhad paprskem z povrchu dovnitr; v ostrych koutech vychazi nizsi nez skutecnost"
+  },
+  "tloustka_oblasti_mm": {
+   "palec_L": {
+    "n": 1480,
+    "p10": 2.11,
+    "median": 5.98
+   },
+   "palec_P": {
+    "n": 1745,
+    "p10": 2.35,
+    "median": 7.0
+   },
+   "prsty_L": {
+    "n": 2464,
+    "p10": 1.66,
+    "median": 3.38
+   },
+   "prsty_P": {
+    "n": 2420,
+    "p10": 1.83,
+    "median": 3.44
+   },
+   "zapesti_L": {
+    "n": 2077,
+    "p10": 5.73,
+    "median": 8.12
+   },
+   "zapesti_P": {
+    "n": 2260,
+    "p10": 4.92,
+    "median": 8.9
+   },
+   "predlokti_L": {
+    "n": 7940,
+    "p10": 7.72,
+    "median": 15.32
+   },
+   "predlokti_P": {
+    "n": 9999,
+    "p10": 4.42,
+    "median": 14.62
+   },
+   "nadlokti_L": {
+    "n": 7887,
+    "p10": 9.28,
+    "median": 20.46
+   },
+   "nadlokti_P": {
+    "n": 7298,
+    "p10": 9.21,
+    "median": 20.28
+   },
+   "krk": {
+    "n": 5698,
+    "p10": 9.17,
+    "median": 23.49
+   },
+   "hlava": {
+    "n": 13046,
+    "p10": 2.64,
+    "median": 15.35
+   },
+   "stehno_L": {
+    "n": 11363,
+    "p10": 12.24,
+    "median": 20.04
+   },
+   "stehno_P": {
+    "n": 13927,
+    "p10": 11.31,
+    "median": 18.38
+   },
+   "berec_L": {
+    "n": 10141,
+    "p10": 8.63,
+    "median": 10.81
+   },
+   "berec_P": {
+    "n": 9084,
+    "p10": 8.38,
+    "median": 10.69
+   },
+   "chodidlo_L": {
+    "n": 4761,
+    "p10": 3.05,
+    "median": 7.84
+   },
+   "chodidlo_P": {
+    "n": 4817,
+    "p10": 3.08,
+    "median": 8.14
+   },
+   "trup": {
+    "n": 10810,
+    "p10": 16.78,
+    "median": 24.97
+   }
+  },
+  "vyhlazeni_podpazi": null,
+  "ruce_zmensene_v_poze": [],
+  "poznamka": "Soubor STL je posunuty tak, ze spodek lezi na z = 0; hodnoty z_min/z_max v teto zprave jsou v souradnicich postavy (podrazky na z = 0).",
+  "velikost_MB": 12.9
+ },
+ "klicenka_objeti_60mm.stl": {
+  "poza": "Objetí (sám sebe)",
+  "typ": "klicenka",
+  "usmev": 0.0,
+  "parametry": {
+   "vyska_mm": 60.0,
+   "voxel_mm": 0.12,
+   "decimace": 0.35,
+   "nafouknuti_mm": 0.12,
+   "uzavreni_mm": 0.12,
+   "otevreni_mm": 0.2,
+   "zesileni_mm": 0.15,
+   "zesileni_palcu": 1.0,
+   "zesileni_nohou_mm": 0.25,
+   "ruce_meritko": 1.0,
+   "ocko": true,
+   "ocko_dira_mm": 4.5,
+   "ocko_tl_mm": 2.5,
+   "podstavec": true,
+   "podstavec_tl_mm": 2.0,
+   "podstavec_okraj_mm": 1.2
+  },
+  "kontroly": {
+   "vrcholu": 154862,
+   "hran": 464616,
+   "trojuhelniku": 309744,
+   "euler": -10,
+   "skorepin": 1,
+   "okrajove_hrany": 0,
+   "nemanifold_hrany": 0,
+   "nemanifold_vrcholy": 0,
+   "volne_vrcholy": 0,
+   "nespojite_normaly": 0,
+   "degenerovane": 0,
+   "protinajici_se_pary": 0,
+   "objem_cm3": 5.268077343677003,
+   "povrch_cm2": 31.690011102878344,
+   "rozmer_mm": [
+    18.43142863330709,
+    15.86220662819165,
+    68.48236580927477
+   ],
+   "z_min_mm": -1.5999999461971448,
+   "z_max_mm": 66.88236586307762,
+   "vodotesna": true,
+   "v_poradku": true
+  },
+  "vady": [],
+  "ocko": {
+   "v_poradku": true,
+   "volny_prumer_diry_mm": 4.5,
+   "pozadovany_prumer_mm": 4.5,
+   "tloustka_ocka_mm": 2.47
+  },
+  "podstavec": {
+   "dosedaci_plocha_mm2": 184.3,
+   "navrzena_plocha_mm2": 195.2,
+   "v_poradku": true
+  },
+  "spodek": {
+   "zarovnano_vrcholu": 639,
+   "nejvetsi_odchylka_pred_mm": 0.0331,
+   "dosedaci_plocha_mm2": 184.3,
+   "nejnizsi_bod_pod_rovinou_mm": -0.0
+  },
+  "stabilita": {
+   "teziste_mm": [
+    0.74,
+    0.23,
+    32.68
+   ],
+   "rezerva_mm": 5.88,
+   "stoji": true
+  },
+  "usazeni_na_zem_mm": -0.0,
+  "tloustka_mm": {
+   "p1": 0.911,
+   "p5": 1.883,
+   "median": 6.347,
+   "podil_pod_0_8": 0.0055,
+   "podil_pod_1_2": 0.0268,
+   "poznamka": "odhad paprskem z povrchu dovnitr; v ostrych koutech vychazi nizsi nez skutecnost"
+  },
+  "tloustka_oblasti_mm": {
+   "palec_L": {
+    "n": 2632,
+    "p10": 1.33,
+    "median": 8.09
+   },
+   "palec_P": {
+    "n": 1820,
+    "p10": 0.97,
+    "median": 9.08
+   },
+   "prsty_L": {
+    "n": 3811,
+    "p10": 0.99,
+    "median": 2.78
+   },
+   "prsty_P": {
+    "n": 4301,
+    "p10": 0.97,
+    "median": 4.46
+   },
+   "zapesti_L": {
+    "n": 1025,
+    "p10": 1.51,
+    "median": 3.92
+   },
+   "zapesti_P": {
+    "n": 1296,
+    "p10": 3.57,
+    "median": 7.11
+   },
+   "predlokti_L": {
+    "n": 4805,
+    "p10": 4.43,
+    "median": 11.39
+   },
+   "predlokti_P": {
+    "n": 5595,
+    "p10": 3.62,
+    "median": 4.66
+   },
+   "nadlokti_L": {
+    "n": 9481,
+    "p10": 5.28,
+    "median": 11.37
+   },
+   "nadlokti_P": {
+    "n": 11062,
+    "p10": 4.28,
+    "median": 9.02
+   },
+   "krk": {
+    "n": 6103,
+    "p10": 6.17,
+    "median": 10.2
+   },
+   "hlava": {
+    "n": 22641,
+    "p10": 2.46,
+    "median": 5.53
+   },
+   "stehno_L": {
+    "n": 14590,
+    "p10": 5.24,
+    "median": 8.56
+   },
+   "stehno_P": {
+    "n": 18722,
+    "p10": 4.69,
+    "median": 7.82
+   },
+   "berec_L": {
+    "n": 12242,
+    "p10": 4.35,
+    "median": 5.05
+   },
+   "berec_P": {
+    "n": 11289,
+    "p10": 4.28,
+    "median": 5.0
+   },
+   "chodidlo_L": {
+    "n": 5283,
+    "p10": 2.09,
+    "median": 4.16
+   },
+   "chodidlo_P": {
+    "n": 5417,
+    "p10": 2.13,
+    "median": 4.15
+   },
+   "trup": {
+    "n": 12747,
+    "p10": 6.29,
+    "median": 11.47
+   }
+  },
+  "vyhlazeni_podpazi": null,
+  "ruce_zmensene_v_poze": [],
+  "poznamka": "Soubor STL je posunuty tak, ze spodek lezi na z = 0; hodnoty z_min/z_max v teto zprave jsou v souradnicich postavy (podrazky na z = 0).",
+  "velikost_MB": 15.5
+ },
+ "figurka_objeti_150mm.stl": {
+  "poza": "Objetí (sám sebe)",
+  "typ": "figurka",
+  "usmev": 0.0,
+  "parametry": {
+   "vyska_mm": 150.0,
+   "voxel_mm": 0.25,
+   "decimace": 0.3,
+   "nafouknuti_mm": 0.05,
+   "uzavreni_mm": 0.15,
+   "otevreni_mm": 0.25,
+   "zesileni_mm": 0.15,
+   "zesileni_palcu": 1.0,
+   "zesileni_nohou_mm": 0.0,
+   "ruce_meritko": 1.0,
+   "ocko": false,
+   "ocko_dira_mm": 4.5,
+   "ocko_tl_mm": 2.5,
+   "podstavec": true,
+   "podstavec_tl_mm": 3.0,
+   "podstavec_okraj_mm": 5.0
+  },
+  "kontroly": {
+   "vrcholu": 128320,
+   "hran": 385044,
+   "trojuhelniku": 256696,
+   "euler": -28,
+   "skorepin": 1,
+   "okrajove_hrany": 0,
+   "nemanifold_hrany": 0,
+   "nemanifold_vrcholy": 0,
+   "volne_vrcholy": 0,
+   "nespojite_normaly": 0,
+   "degenerovane": 0,
+   "protinajici_se_pary": 0,
+   "objem_cm3": 73.42354636752384,
+   "povrch_cm2": 192.56925041933752,
+   "rozmer_mm": [
+    49.415267101547585,
+    40.89513132576848,
+    151.91740334914505
+   ],
+   "z_min_mm": -2.6000000269990737,
+   "z_max_mm": 149.317403322146,
+   "vodotesna": true,
+   "v_poradku": true
+  },
+  "vady": [],
+  "ocko": null,
+  "podstavec": {
+   "dosedaci_plocha_mm2": 1433.0,
+   "navrzena_plocha_mm2": 1495.2,
+   "v_poradku": true
+  },
+  "spodek": {
+   "zarovnano_vrcholu": 376,
+   "nejvetsi_odchylka_pred_mm": 0.0381,
+   "dosedaci_plocha_mm2": 1433.0,
+   "nejnizsi_bod_pod_rovinou_mm": 0.0
+  },
+  "stabilita": {
+   "teziste_mm": [
+    1.74,
+    0.63,
+    81.44
+   ],
+   "rezerva_mm": 16.73,
+   "stoji": true
+  },
+  "usazeni_na_zem_mm": -0.0,
+  "tloustka_mm": {
+   "p1": 1.089,
+   "p5": 2.42,
+   "median": 14.894,
+   "podil_pod_0_8": 0.0052,
+   "podil_pod_1_2": 0.0125,
+   "poznamka": "odhad paprskem z povrchu dovnitr; v ostrych koutech vychazi nizsi nez skutecnost"
+  },
+  "tloustka_oblasti_mm": {
+   "palec_L": {
+    "n": 2800,
+    "p10": 2.44,
+    "median": 17.38
+   },
+   "palec_P": {
+    "n": 2164,
+    "p10": 1.66,
+    "median": 18.06
+   },
+   "prsty_L": {
+    "n": 3556,
+    "p10": 1.28,
+    "median": 3.8
+   },
+   "prsty_P": {
+    "n": 4825,
+    "p10": 1.19,
+    "median": 5.32
+   },
+   "zapesti_L": {
+    "n": 1089,
+    "p10": 2.86,
+    "median": 8.66
+   },
+   "zapesti_P": {
+    "n": 1092,
+    "p10": 3.93,
+    "median": 10.12
+   },
+   "predlokti_L": {
+    "n": 4560,
+    "p10": 8.86,
+    "median": 24.29
+   },
+   "predlokti_P": {
+    "n": 4593,
+    "p10": 8.32,
+    "median": 10.4
+   },
+   "nadlokti_L": {
+    "n": 8722,
+    "p10": 10.19,
+    "median": 24.88
+   },
+   "nadlokti_P": {
+    "n": 10126,
+    "p10": 8.98,
+    "median": 18.95
+   },
+   "krk": {
+    "n": 5581,
+    "p10": 10.35,
+    "median": 23.02
+   },
+   "hlava": {
+    "n": 12934,
+    "p10": 2.28,
+    "median": 15.25
+   },
+   "stehno_L": {
+    "n": 11609,
+    "p10": 12.31,
+    "median": 21.02
+   },
+   "stehno_P": {
+    "n": 15496,
+    "p10": 10.74,
+    "median": 18.89
+   },
+   "berec_L": {
+    "n": 9969,
+    "p10": 8.63,
+    "median": 10.81
+   },
+   "berec_P": {
+    "n": 8933,
+    "p10": 8.37,
+    "median": 10.68
+   },
+   "chodidlo_L": {
+    "n": 4691,
+    "p10": 3.05,
+    "median": 7.86
+   },
+   "chodidlo_P": {
+    "n": 4746,
+    "p10": 3.08,
+    "median": 8.14
+   },
+   "trup": {
+    "n": 10834,
+    "p10": 10.17,
+    "median": 27.17
+   }
+  },
+  "vyhlazeni_podpazi": null,
+  "ruce_zmensene_v_poze": [],
+  "poznamka": "Soubor STL je posunuty tak, ze spodek lezi na z = 0; hodnoty z_min/z_max v teto zprave jsou v souradnicich postavy (podrazky na z = 0).",
+  "velikost_MB": 12.8
+ },
+ "figurka_objeti_nekoho_150mm.stl": {
+  "poza": "Objetí (někoho)",
+  "typ": "figurka",
+  "usmev": 0.0,
+  "parametry": {
+   "vyska_mm": 150.0,
+   "voxel_mm": 0.25,
+   "decimace": 0.3,
+   "nafouknuti_mm": 0.05,
+   "uzavreni_mm": 0.15,
+   "otevreni_mm": 0.25,
+   "zesileni_mm": 0.15,
+   "zesileni_palcu": 1.0,
+   "zesileni_nohou_mm": 0.0,
+   "ruce_meritko": 1.0,
+   "ocko": false,
+   "ocko_dira_mm": 4.5,
+   "ocko_tl_mm": 2.5,
+   "podstavec": true,
+   "podstavec_tl_mm": 3.0,
+   "podstavec_okraj_mm": 5.0
+  },
+  "kontroly": {
+   "vrcholu": 133962,
+   "hran": 401916,
+   "trojuhelniku": 267944,
+   "euler": -10,
+   "skorepin": 1,
+   "okrajove_hrany": 0,
+   "nemanifold_hrany": 0,
+   "nemanifold_vrcholy": 0,
+   "volne_vrcholy": 0,
+   "nespojite_normaly": 0,
+   "degenerovane": 0,
+   "protinajici_se_pary": 0,
+   "objem_cm3": 75.39309391363284,
+   "povrch_cm2": 201.42936928721159,
+   "rozmer_mm": [
+    57.670476211748806,
+    52.026233486053215,
+    151.03451062739458
+   ],
+   "z_min_mm": -2.6000000269990737,
+   "z_max_mm": 148.4345106003955,
+   "vodotesna": true,
+   "v_poradku": true
+  },
+  "vady": [],
+  "ocko": null,
+  "podstavec": {
+   "dosedaci_plocha_mm2": 1433.2,
+   "navrzena_plocha_mm2": 1495.2,
+   "v_poradku": true
+  },
+  "spodek": {
+   "zarovnano_vrcholu": 376,
+   "nejvetsi_odchylka_pred_mm": 0.0381,
+   "dosedaci_plocha_mm2": 1433.2,
+   "nejnizsi_bod_pod_rovinou_mm": 0.0
+  },
+  "stabilita": {
+   "teziste_mm": [
+    1.52,
+    -0.54,
+    82.69
+   ],
+   "rezerva_mm": 15.79,
+   "stoji": true
+  },
+  "usazeni_na_zem_mm": -0.0,
+  "tloustka_mm": {
+   "p1": 0.918,
+   "p5": 2.123,
+   "median": 13.809,
+   "podil_pod_0_8": 0.007,
+   "podil_pod_1_2": 0.0186,
+   "poznamka": "odhad paprskem z povrchu dovnitr; v ostrych koutech vychazi nizsi nez skutecnost"
+  },
+  "tloustka_oblasti_mm": {
+   "palec_L": {
+    "n": 670,
+    "p10": 1.59,
+    "median": 3.38
+   },
+   "palec_P": {
+    "n": 687,
+    "p10": 1.27,
+    "median": 2.78
+   },
+   "prsty_L": {
+    "n": 2708,
+    "p10": 1.15,
+    "median": 1.89
+   },
+   "prsty_P": {
+    "n": 2451,
+    "p10": 1.27,
+    "median": 2.7
+   },
+   "zapesti_L": {
+    "n": 1191,
+    "p10": 2.94,
+    "median": 7.75
+   },
+   "zapesti_P": {
+    "n": 1201,
+    "p10": 4.19,
+    "median": 8.24
+   },
+   "predlokti_L": {
+    "n": 4496,
+    "p10": 7.63,
+    "median": 9.54
+   },
+   "predlokti_P": {
+    "n": 4308,
+    "p10": 7.8,
+    "median": 9.39
+   },
+   "nadlokti_L": {
+    "n": 11868,
+    "p10": 7.96,
+    "median": 18.03
+   },
+   "nadlokti_P": {
+    "n": 12958,
+    "p10": 3.17,
+    "median": 17.18
+   },
+   "krk": {
+    "n": 5525,
+    "p10": 11.19,
+    "median": 23.62
+   },
+   "hlava": {
+    "n": 12937,
+    "p10": 2.1,
+    "median": 15.11
+   },
+   "stehno_L": {
+    "n": 11665,
+    "p10": 12.34,
+    "median": 21.21
+   },
+   "stehno_P": {
+    "n": 15723,
+    "p10": 10.77,
+    "median": 19.19
+   },
+   "berec_L": {
+    "n": 9960,
+    "p10": 8.63,
+    "median": 10.81
+   },
+   "berec_P": {
+    "n": 8916,
+    "p10": 8.38,
+    "median": 10.69
+   },
+   "chodidlo_L": {
+    "n": 4685,
+    "p10": 3.05,
+    "median": 7.86
+   },
+   "chodidlo_P": {
+    "n": 4748,
+    "p10": 3.08,
+    "median": 8.14
+   },
+   "trup": {
+    "n": 17265,
+    "p10": 15.85,
+    "median": 26.14
+   }
+  },
+  "vyhlazeni_podpazi": null,
+  "ruce_zmensene_v_poze": [],
+  "poznamka": "Soubor STL je posunuty tak, ze spodek lezi na z = 0; hodnoty z_min/z_max v teto zprave jsou v souradnicich postavy (podrazky na z = 0).",
+  "velikost_MB": 13.4
+ },
+ "figurka_otevrena_naruc_150mm.stl": {
+  "poza": "Otevřená náruč",
+  "typ": "figurka",
+  "usmev": 0.0,
+  "parametry": {
+   "vyska_mm": 150.0,
+   "voxel_mm": 0.25,
+   "decimace": 0.3,
+   "nafouknuti_mm": 0.05,
+   "uzavreni_mm": 0.15,
+   "otevreni_mm": 0.25,
+   "zesileni_mm": 0.15,
+   "zesileni_palcu": 1.0,
+   "zesileni_nohou_mm": 0.0,
+   "ruce_meritko": 1.0,
+   "ocko": false,
+   "ocko_dira_mm": 4.5,
+   "ocko_tl_mm": 2.5,
+   "podstavec": true,
+   "podstavec_tl_mm": 3.0,
+   "podstavec_okraj_mm": 5.0
+  },
+  "kontroly": {
+   "vrcholu": 135013,
+   "hran": 405045,
+   "trojuhelniku": 270030,
+   "euler": -2,
+   "skorepin": 1,
+   "okrajove_hrany": 0,
+   "nemanifold_hrany": 0,
+   "nemanifold_vrcholy": 0,
+   "volne_vrcholy": 0,
+   "nespojite_normaly": 0,
+   "degenerovane": 0,
+   "protinajici_se_pary": 0,
+   "objem_cm3": 75.76853259946367,
+   "povrch_cm2": 201.4502802088815,
+   "rozmer_mm": [
+    106.60505901957454,
+    51.17933546046558,
+    152.67600687153075
+   ],
+   "z_min_mm": -2.6000000269990737,
+   "z_max_mm": 150.07600684453166,
+   "vodotesna": true,
+   "v_poradku": true
+  },
+  "vady": [],
+  "ocko": null,
+  "podstavec": {
+   "dosedaci_plocha_mm2": 1433.1,
+   "navrzena_plocha_mm2": 1495.2,
+   "v_poradku": true
+  },
+  "spodek": {
+   "zarovnano_vrcholu": 374,
+   "nejvetsi_odchylka_pred_mm": 0.0381,
+   "dosedaci_plocha_mm2": 1433.1,
+   "nejnizsi_bod_pod_rovinou_mm": 0.0
+  },
+  "stabilita": {
+   "teziste_mm": [
+    1.45,
+    1.49,
+    82.56
+   ],
+   "rezerva_mm": 15.85,
+   "stoji": true
+  },
+  "usazeni_na_zem_mm": -0.0,
+  "tloustka_mm": {
+   "p1": 1.226,
+   "p5": 2.143,
+   "median": 13.812,
+   "podil_pod_0_8": 0.0027,
+   "podil_pod_1_2": 0.0093,
+   "poznamka": "odhad paprskem z povrchu dovnitr; v ostrych koutech vychazi nizsi nez skutecnost"
+  },
+  "tloustka_oblasti_mm": {
+   "palec_L": {
+    "n": 974,
+    "p10": 1.68,
+    "median": 2.75
+   },
+   "palec_P": {
+    "n": 1033,
+    "p10": 1.55,
+    "median": 3.07
+   },
+   "prsty_L": {
+    "n": 2383,
+    "p10": 1.2,
+    "median": 1.75
+   },
+   "prsty_P": {
+    "n": 2612,
+    "p10": 1.15,
+    "median": 1.78
+   },
+   "zapesti_L": {
+    "n": 1673,
+    "p10": 2.93,
+    "median": 7.09
+   },
+   "zapesti_P": {
+    "n": 1631,
+    "p10": 4.14,
+    "median": 8.16
+   },
+   "predlokti_L": {
+    "n": 4704,
+    "p10": 7.65,
+    "median": 9.46
+   },
+   "predlokti_P": {
+    "n": 4355,
+    "p10": 7.97,
+    "median": 9.4
+   },
+   "nadlokti_L": {
+    "n": 11946,
+    "p10": 8.97,
+    "median": 17.02
+   },
+   "nadlokti_P": {
+    "n": 12121,
+    "p10": 8.07,
+    "median": 17.53
+   },
+   "krk": {
+    "n": 5608,
+    "p10": 12.36,
+    "median": 24.22
+   },
+   "hlava": {
+    "n": 12916,
+    "p10": 2.37,
+    "median": 15.24
+   },
+   "stehno_L": {
+    "n": 11751,
+    "p10": 12.32,
+    "median": 21.14
+   },
+   "stehno_P": {
+    "n": 15773,
+    "p10": 10.76,
+    "median": 19.11
+   },
+   "berec_L": {
+    "n": 10011,
+    "p10": 8.63,
+    "median": 10.81
+   },
+   "berec_P": {
+    "n": 8964,
+    "p10": 8.38,
+    "median": 10.68
+   },
+   "chodidlo_L": {
+    "n": 4707,
+    "p10": 3.05,
+    "median": 7.85
+   },
+   "chodidlo_P": {
+    "n": 4769,
+    "p10": 3.08,
+    "median": 8.14
+   },
+   "trup": {
+    "n": 17082,
+    "p10": 16.3,
+    "median": 25.92
+   }
+  },
+  "vyhlazeni_podpazi": null,
+  "ruce_zmensene_v_poze": [],
+  "poznamka": "Soubor STL je posunuty tak, ze spodek lezi na z = 0; hodnoty z_min/z_max v teto zprave jsou v souradnicich postavy (podrazky na z = 0).",
+  "velikost_MB": 13.5
+ },
+ "figurka_shaka_150mm.stl": {
+  "poza": "Shaka (hang loose)",
+  "typ": "figurka",
+  "usmev": 0.0,
+  "parametry": {
+   "vyska_mm": 150.0,
+   "voxel_mm": 0.25,
+   "decimace": 0.3,
+   "nafouknuti_mm": 0.05,
+   "uzavreni_mm": 0.15,
+   "otevreni_mm": 0.25,
+   "zesileni_mm": 0.15,
+   "zesileni_palcu": 1.0,
+   "zesileni_nohou_mm": 0.0,
+   "ruce_meritko": 1.0,
+   "ocko": false,
+   "ocko_dira_mm": 4.5,
+   "ocko_tl_mm": 2.5,
+   "podstavec": true,
+   "podstavec_tl_mm": 3.0,
+   "podstavec_okraj_mm": 5.0,
+   "vyhlazeni_podpazi": 25
+  },
+  "kontroly": {
+   "vrcholu": 131451,
+   "hran": 394377,
+   "trojuhelniku": 262918,
+   "euler": -8,
+   "skorepin": 1,
+   "okrajove_hrany": 0,
+   "nemanifold_hrany": 0,
+   "nemanifold_vrcholy": 0,
+   "volne_vrcholy": 0,
+   "nespojite_normaly": 0,
+   "degenerovane": 0,
+   "protinajici_se_pary": 0,
+   "objem_cm3": 74.20955566822548,
+   "povrch_cm2": 197.77387003475945,
+   "rozmer_mm": [
+    59.74106313120046,
+    38.724878958370795,
+    153.11336256936292
+   ],
+   "z_min_mm": -2.6000000269990737,
+   "z_max_mm": 150.51336254236384,
+   "vodotesna": true,
+   "v_poradku": true
+  },
+  "vady": [],
+  "ocko": null,
+  "podstavec": {
+   "dosedaci_plocha_mm2": 1432.9,
+   "navrzena_plocha_mm2": 1495.2,
+   "v_poradku": true
+  },
+  "spodek": {
+   "zarovnano_vrcholu": 388,
+   "nejvetsi_odchylka_pred_mm": 0.0381,
+   "dosedaci_plocha_mm2": 1432.9,
+   "nejnizsi_bod_pod_rovinou_mm": 0.0
+  },
+  "stabilita": {
+   "teziste_mm": [
+    1.58,
+    1.56,
+    81.02
+   ],
+   "rezerva_mm": 15.79,
+   "stoji": true
+  },
+  "usazeni_na_zem_mm": -0.0,
+  "tloustka_mm": {
+   "p1": 1.44,
+   "p5": 2.818,
+   "median": 13.631,
+   "podil_pod_0_8": 0.0025,
+   "podil_pod_1_2": 0.0064,
+   "poznamka": "odhad paprskem z povrchu dovnitr; v ostrych koutech vychazi nizsi nez skutecnost"
+  },
+  "tloustka_oblasti_mm": {
+   "palec_L": {
+    "n": 1948,
+    "p10": 2.1,
+    "median": 7.64
+   },
+   "palec_P": {
+    "n": 1990,
+    "p10": 2.27,
+    "median": 7.67
+   },
+   "prsty_L": {
+    "n": 3162,
+    "p10": 1.52,
+    "median": 3.24
+   },
+   "prsty_P": {
+    "n": 3252,
+    "p10": 1.67,
+    "median": 3.49
+   },
+   "zapesti_L": {
+    "n": 2157,
+    "p10": 5.53,
+    "median": 8.01
+   },
+   "zapesti_P": {
+    "n": 2220,
+    "p10": 5.82,
+    "median": 9.08
+   },
+   "predlokti_L": {
+    "n": 6492,
+    "p10": 7.82,
+    "median": 10.06
+   },
+   "predlokti_P": {
+    "n": 8209,
+    "p10": 7.07,
+    "median": 10.17
+   },
+   "nadlokti_L": {
+    "n": 9529,
+    "p10": 9.02,
+    "median": 19.91
+   },
+   "nadlokti_P": {
+    "n": 8913,
+    "p10": 7.94,
+    "median": 18.09
+   },
+   "krk": {
+    "n": 5741,
+    "p10": 8.37,
+    "median": 22.96
+   },
+   "hlava": {
+    "n": 13327,
+    "p10": 2.55,
+    "median": 15.33
+   },
+   "stehno_L": {
+    "n": 10893,
+    "p10": 12.44,
+    "median": 19.37
+   },
+   "stehno_P": {
+    "n": 13381,
+    "p10": 11.14,
+    "median": 17.51
+   },
+   "berec_L": {
+    "n": 10415,
+    "p10": 8.62,
+    "median": 10.81
+   },
+   "berec_P": {
+    "n": 9325,
+    "p10": 8.39,
+    "median": 10.69
+   },
+   "chodidlo_L": {
+    "n": 4867,
+    "p10": 3.05,
+    "median": 7.87
+   },
+   "chodidlo_P": {
+    "n": 4916,
+    "p10": 3.08,
+    "median": 8.14
+   },
+   "trup": {
+    "n": 10714,
+    "p10": 12.3,
+    "median": 24.57
+   }
+  },
+  "vyhlazeni_podpazi": {
+   "vrcholu": 5010,
+   "nejvetsi_posun_mm": 2.04,
+   "sila_vlevo": 1.0,
+   "sila_vpravo": 1.0
+  },
+  "ruce_zmensene_v_poze": [],
+  "poznamka": "Soubor STL je posunuty tak, ze spodek lezi na z = 0; hodnoty z_min/z_max v teto zprave jsou v souradnicich postavy (podrazky na z = 0).",
+  "velikost_MB": 13.1
+ },
+ "klicenka_ruce_na_pasku_60mm.stl": {
+  "poza": "Ruce na pásku",
+  "typ": "klicenka",
+  "usmev": 0.0,
+  "parametry": {
+   "vyska_mm": 60.0,
+   "voxel_mm": 0.12,
+   "decimace": 0.35,
+   "nafouknuti_mm": 0.12,
+   "uzavreni_mm": 0.12,
+   "otevreni_mm": 0.2,
+   "zesileni_mm": 0.0,
+   "zesileni_palcu": 1.0,
+   "zesileni_nohou_mm": 0.25,
+   "ruce_meritko": 1.0,
+   "ocko": true,
+   "ocko_dira_mm": 4.5,
+   "ocko_tl_mm": 2.5,
+   "podstavec": true,
+   "podstavec_tl_mm": 2.0,
+   "podstavec_okraj_mm": 1.2,
+   "vyhlazeni_podpazi": 25
+  },
+  "kontroly": {
+   "vrcholu": 103511,
+   "hran": 310545,
+   "trojuhelniku": 207030,
+   "euler": -4,
+   "skorepin": 1,
+   "okrajove_hrany": 0,
+   "nemanifold_hrany": 0,
+   "nemanifold_vrcholy": 0,
+   "volne_vrcholy": 0,
+   "nespojite_normaly": 0,
+   "degenerovane": 0,
+   "protinajici_se_pary": 0,
+   "objem_cm3": 5.148660538562119,
+   "povrch_cm2": 30.40935063971605,
+   "rozmer_mm": [
+    18.165334664074404,
+    15.22046110834343,
+    68.93844570637741
+   ],
+   "z_min_mm": -1.6000431021691464,
+   "z_max_mm": 67.33840260420827,
+   "vodotesna": true,
+   "v_poradku": true
+  },
+  "vady": [],
+  "ocko": {
+   "v_poradku": true,
+   "volny_prumer_diry_mm": 4.49,
+   "pozadovany_prumer_mm": 4.5,
+   "tloustka_ocka_mm": 2.47
+  },
+  "podstavec": {
+   "dosedaci_plocha_mm2": 184.1,
+   "navrzena_plocha_mm2": 195.2,
+   "v_poradku": true
+  },
+  "spodek": {
+   "zarovnano_vrcholu": 441,
+   "nejvetsi_odchylka_pred_mm": 0.0337,
+   "dosedaci_plocha_mm2": 184.1,
+   "nejnizsi_bod_pod_rovinou_mm": 0.0
+  },
+  "stabilita": {
+   "teziste_mm": [
+    0.65,
+    0.43,
+    32.23
+   ],
+   "rezerva_mm": 5.67,
+   "stoji": true
+  },
+  "usazeni_na_zem_mm": -0.0,
+  "tloustka_mm": {
+   "p1": 0.868,
+   "p5": 2.245,
+   "median": 6.585,
+   "podil_pod_0_8": 0.0085,
+   "podil_pod_1_2": 0.0206,
+   "poznamka": "odhad paprskem z povrchu dovnitr; v ostrych koutech vychazi nizsi nez skutecnost"
+  },
+  "tloustka_oblasti_mm": {
+   "palec_L": {
+    "n": 376,
+    "p10": 3.07,
+    "median": 11.4
+   },
+   "palec_P": {
+    "n": 1061,
+    "p10": 2.63,
+    "median": 10.87
+   },
+   "prsty_L": {
+    "n": 2347,
+    "p10": 3.37,
+    "median": 11.92
+   },
+   "prsty_P": {
+    "n": 3582,
+    "p10": 0.88,
+    "median": 9.73
+   },
+   "zapesti_L": {
+    "n": 656,
+    "p10": 2.88,
+    "median": 3.67
+   },
+   "zapesti_P": {
+    "n": 1000,
+    "p10": 3.19,
+    "median": 5.05
+   },
+   "predlokti_L": {
+    "n": 3711,
+    "p10": 3.65,
+    "median": 12.45
+   },
+   "predlokti_P": {
+    "n": 3759,
+    "p10": 3.88,
+    "median": 11.55
+   },
+   "nadlokti_L": {
+    "n": 6870,
+    "p10": 4.57,
+    "median": 9.91
+   },
+   "nadlokti_P": {
+    "n": 7706,
+    "p10": 3.16,
+    "median": 8.62
+   },
+   "krk": {
+    "n": 4544,
+    "p10": 6.04,
+    "median": 10.02
+   },
+   "hlava": {
+    "n": 16021,
+    "p10": 2.46,
+    "median": 5.68
+   },
+   "stehno_L": {
+    "n": 8478,
+    "p10": 5.2,
+    "median": 7.57
+   },
+   "stehno_P": {
+    "n": 10898,
+    "p10": 4.65,
+    "median": 7.07
+   },
+   "berec_L": {
+    "n": 8621,
+    "p10": 4.33,
+    "median": 5.04
+   },
+   "berec_P": {
+    "n": 7918,
+    "p10": 4.29,
+    "median": 5.0
+   },
+   "chodidlo_L": {
+    "n": 3868,
+    "p10": 2.09,
+    "median": 4.17
+   },
+   "chodidlo_P": {
+    "n": 3904,
+    "p10": 2.13,
+    "median": 4.16
+   },
+   "trup": {
+    "n": 8191,
+    "p10": 6.69,
+    "median": 10.14
+   }
+  },
+  "vyhlazeni_podpazi": {
+   "vrcholu": 5010,
+   "nejvetsi_posun_mm": 2.213,
+   "sila_vlevo": 1.0,
+   "sila_vpravo": 1.0
+  },
+  "ruce_zmensene_v_poze": [],
+  "poznamka": "Soubor STL je posunuty tak, ze spodek lezi na z = 0; hodnoty z_min/z_max v teto zprave jsou v souradnicich postavy (podrazky na z = 0).",
+  "velikost_MB": 10.4
+ },
+ "figurka_ruce_na_pasku_150mm.stl": {
+  "poza": "Ruce na pásku",
+  "typ": "figurka",
+  "usmev": 0.0,
+  "parametry": {
+   "vyska_mm": 150.0,
+   "voxel_mm": 0.25,
+   "decimace": 0.3,
+   "nafouknuti_mm": 0.05,
+   "uzavreni_mm": 0.15,
+   "otevreni_mm": 0.25,
+   "zesileni_mm": 0.0,
+   "zesileni_palcu": 1.0,
+   "zesileni_nohou_mm": 0.0,
+   "ruce_meritko": 1.0,
+   "ocko": false,
+   "ocko_dira_mm": 4.5,
+   "ocko_tl_mm": 2.5,
+   "podstavec": true,
+   "podstavec_tl_mm": 3.0,
+   "podstavec_okraj_mm": 5.0,
+   "vyhlazeni_podpazi": 25
+  },
+  "kontroly": {
+   "vrcholu": 121304,
+   "hran": 363960,
+   "trojuhelniku": 242640,
+   "euler": -16,
+   "skorepin": 1,
+   "okrajove_hrany": 0,
+   "nemanifold_hrany": 0,
+   "nemanifold_vrcholy": 0,
+   "volne_vrcholy": 0,
+   "nespojite_normaly": 0,
+   "degenerovane": 0,
+   "protinajici_se_pary": 0,
+   "objem_cm3": 71.94326869395847,
+   "povrch_cm2": 183.24308730564172,
+   "rozmer_mm": [
+    49.415267101547585,
+    39.302384329156745,
+    152.4990726173508
+   ],
+   "z_min_mm": -2.6000000269990737,
+   "z_max_mm": 149.89907259035172,
+   "vodotesna": true,
+   "v_poradku": true
+  },
+  "vady": [],
+  "ocko": null,
+  "podstavec": {
+   "dosedaci_plocha_mm2": 1433.0,
+   "navrzena_plocha_mm2": 1495.2,
+   "v_poradku": true
+  },
+  "spodek": {
+   "zarovnano_vrcholu": 387,
+   "nejvetsi_odchylka_pred_mm": 0.0381,
+   "dosedaci_plocha_mm2": 1433.0,
+   "nejnizsi_bod_pod_rovinou_mm": 0.0
+  },
+  "stabilita": {
+   "teziste_mm": [
+    1.6,
+    1.06,
+    80.4
+   ],
+   "rezerva_mm": 16.29,
+   "stoji": true
+  },
+  "usazeni_na_zem_mm": -0.0,
+  "tloustka_mm": {
+   "p1": 1.057,
+   "p5": 2.976,
+   "median": 15.702,
+   "podil_pod_0_8": 0.0051,
+   "podil_pod_1_2": 0.0129,
+   "poznamka": "odhad paprskem z povrchu dovnitr; v ostrych koutech vychazi nizsi nez skutecnost"
+  },
+  "tloustka_oblasti_mm": {
+   "palec_L": {
+    "n": 531,
+    "p10": 5.93,
+    "median": 26.77
+   },
+   "palec_P": {
+    "n": 1288,
+    "p10": 4.19,
+    "median": 12.32
+   },
+   "prsty_L": {
+    "n": 3363,
+    "p10": 6.97,
+    "median": 28.7
+   },
+   "prsty_P": {
+    "n": 4869,
+    "p10": 1.17,
+    "median": 19.07
+   },
+   "zapesti_L": {
+    "n": 907,
+    "p10": 6.29,
+    "median": 8.35
+   },
+   "zapesti_P": {
+    "n": 1217,
+    "p10": 6.95,
+    "median": 9.4
+   },
+   "predlokti_L": {
+    "n": 4653,
+    "p10": 8.27,
+    "median": 29.17
+   },
+   "predlokti_P": {
+    "n": 4585,
+    "p10": 8.67,
+    "median": 25.14
+   },
+   "nadlokti_L": {
+    "n": 8285,
+    "p10": 10.44,
+    "median": 23.94
+   },
+   "nadlokti_P": {
+    "n": 9607,
+    "p10": 6.05,
+    "median": 20.04
+   },
+   "krk": {
+    "n": 5772,
+    "p10": 8.49,
+    "median": 23.17
+   },
+   "hlava": {
+    "n": 13220,
+    "p10": 2.64,
+    "median": 15.37
+   },
+   "stehno_L": {
+    "n": 10106,
+    "p10": 12.31,
+    "median": 18.37
+   },
+   "stehno_P": {
+    "n": 13247,
+    "p10": 10.69,
+    "median": 17.06
+   },
+   "berec_L": {
+    "n": 10390,
+    "p10": 8.62,
+    "median": 10.81
+   },
+   "berec_P": {
+    "n": 9311,
+    "p10": 8.38,
+    "median": 10.69
+   },
+   "chodidlo_L": {
+    "n": 4861,
+    "p10": 3.05,
+    "median": 7.87
+   },
+   "chodidlo_P": {
+    "n": 4908,
+    "p10": 3.08,
+    "median": 8.14
+   },
+   "trup": {
+    "n": 10184,
+    "p10": 8.37,
+    "median": 24.64
+   }
+  },
+  "vyhlazeni_podpazi": {
+   "vrcholu": 5010,
+   "nejvetsi_posun_mm": 5.534,
+   "sila_vlevo": 1.0,
+   "sila_vpravo": 1.0
+  },
+  "ruce_zmensene_v_poze": [],
+  "poznamka": "Soubor STL je posunuty tak, ze spodek lezi na z = 0; hodnoty z_min/z_max v teto zprave jsou v souradnicich postavy (podrazky na z = 0).",
+  "velikost_MB": 12.1
+ },
+ "klicenka_chill_guy_60mm.stl": {
+  "poza": "Chill guy",
+  "typ": "klicenka",
+  "usmev": 0.8,
+  "parametry": {
+   "vyska_mm": 60.0,
+   "voxel_mm": 0.12,
+   "decimace": 0.35,
+   "nafouknuti_mm": 0.12,
+   "uzavreni_mm": 0.12,
+   "otevreni_mm": 0.2,
+   "zesileni_mm": 0.0,
+   "zesileni_palcu": 1.0,
+   "zesileni_nohou_mm": 0.25,
+   "ruce_meritko": 1.0,
+   "ocko": true,
+   "ocko_dira_mm": 4.5,
+   "ocko_tl_mm": 2.5,
+   "podstavec": true,
+   "podstavec_tl_mm": 2.0,
+   "podstavec_okraj_mm": 1.2,
+   "vyhlazeni_podpazi": 25
+  },
+  "kontroly": {
+   "vrcholu": 103069,
+   "hran": 309225,
+   "trojuhelniku": 206150,
+   "euler": -6,
+   "skorepin": 1,
+   "okrajove_hrany": 0,
+   "nemanifold_hrany": 0,
+   "nemanifold_vrcholy": 0,
+   "volne_vrcholy": 0,
+   "nespojite_normaly": 0,
+   "degenerovane": 0,
+   "protinajici_se_pary": 0,
+   "objem_cm3": 5.154800687609301,
+   "povrch_cm2": 30.40726714447924,
+   "rozmer_mm": [
+    21.237526706853355,
+    13.026040611970767,
+    69.07683226171142
+   ],
+   "z_min_mm": -1.5999999461971448,
+   "z_max_mm": 67.47683231551427,
+   "vodotesna": true,
+   "v_poradku": true
+  },
+  "vady": [],
+  "ocko": {
+   "v_poradku": true,
+   "volny_prumer_diry_mm": 4.5,
+   "pozadovany_prumer_mm": 4.5,
+   "tloustka_ocka_mm": 2.47
+  },
+  "podstavec": {
+   "dosedaci_plocha_mm2": 184.2,
+   "navrzena_plocha_mm2": 195.2,
+   "v_poradku": true
+  },
+  "spodek": {
+   "zarovnano_vrcholu": 447,
+   "nejvetsi_odchylka_pred_mm": 0.0321,
+   "dosedaci_plocha_mm2": 184.2,
+   "nejnizsi_bod_pod_rovinou_mm": -0.0
+  },
+  "stabilita": {
+   "teziste_mm": [
+    0.67,
+    0.79,
+    32.36
+   ],
+   "rezerva_mm": 5.31,
+   "stoji": true
+  },
+  "usazeni_na_zem_mm": -0.0,
+  "tloustka_mm": {
+   "p1": 1.057,
+   "p5": 2.459,
+   "median": 6.37,
+   "podil_pod_0_8": 0.0043,
+   "podil_pod_1_2": 0.0137,
+   "poznamka": "odhad paprskem z povrchu dovnitr; v ostrych koutech vychazi nizsi nez skutecnost"
+  },
+  "tloustka_oblasti_mm": {
+   "palec_L": {
+    "n": 1219,
+    "p10": 6.82,
+    "median": 11.83
+   },
+   "palec_P": {
+    "n": 1100,
+    "p10": 5.6,
+    "median": 10.8
+   },
+   "prsty_L": {
+    "n": 2090,
+    "p10": 9.74,
+    "median": 13.24
+   },
+   "prsty_P": {
+    "n": 2221,
+    "p10": 2.73,
+    "median": 12.47
+   },
+   "zapesti_L": {
+    "n": 658,
+    "p10": 10.74,
+    "median": 11.98
+   },
+   "zapesti_P": {
+    "n": 593,
+    "p10": 11.43,
+    "median": 12.48
+   },
+   "predlokti_L": {
+    "n": 4374,
+    "p10": 4.05,
+    "median": 10.1
+   },
+   "predlokti_P": {
+    "n": 4698,
+    "p10": 3.95,
+    "median": 10.64
+   },
+   "nadlokti_L": {
+    "n": 7681,
+    "p10": 3.85,
+    "median": 8.72
+   },
+   "nadlokti_P": {
+    "n": 7478,
+    "p10": 3.46,
+    "median": 8.07
+   },
+   "krk": {
+    "n": 4651,
+    "p10": 5.94,
+    "median": 10.01
+   },
+   "hlava": {
+    "n": 16758,
+    "p10": 2.46,
+    "median": 5.67
+   },
+   "stehno_L": {
+    "n": 7065,
+    "p10": 5.08,
+    "median": 6.7
+   },
+   "stehno_P": {
+    "n": 9354,
+    "p10": 4.86,
+    "median": 6.71
+   },
+   "berec_L": {
+    "n": 8897,
+    "p10": 4.33,
+    "median": 5.04
+   },
+   "berec_P": {
+    "n": 8169,
+    "p10": 4.28,
+    "median": 4.99
+   },
+   "chodidlo_L": {
+    "n": 3993,
+    "p10": 2.09,
+    "median": 4.17
+   },
+   "chodidlo_P": {
+    "n": 4039,
+    "p10": 2.13,
+    "median": 4.16
+   },
+   "trup": {
+    "n": 8031,
+    "p10": 7.53,
+    "median": 10.04
+   }
+  },
+  "vyhlazeni_podpazi": {
+   "vrcholu": 5010,
+   "nejvetsi_posun_mm": 1.336,
+   "sila_vlevo": 1.0,
+   "sila_vpravo": 1.0
+  },
+  "ruce_zmensene_v_poze": [
+   "Left",
+   "Right"
+  ],
+  "poznamka": "Soubor STL je posunuty tak, ze spodek lezi na z = 0; hodnoty z_min/z_max v teto zprave jsou v souradnicich postavy (podrazky na z = 0).",
+  "velikost_MB": 10.3
+ },
+ "figurka_chill_guy_150mm.stl": {
+  "poza": "Chill guy",
+  "typ": "figurka",
+  "usmev": 0.8,
+  "parametry": {
+   "vyska_mm": 150.0,
+   "voxel_mm": 0.25,
+   "decimace": 0.3,
+   "nafouknuti_mm": 0.05,
+   "uzavreni_mm": 0.15,
+   "otevreni_mm": 0.25,
+   "zesileni_mm": 0.0,
+   "zesileni_palcu": 1.0,
+   "zesileni_nohou_mm": 0.0,
+   "ruce_meritko": 1.0,
+   "ocko": false,
+   "ocko_dira_mm": 4.5,
+   "ocko_tl_mm": 2.5,
+   "podstavec": true,
+   "podstavec_tl_mm": 3.0,
+   "podstavec_okraj_mm": 5.0,
+   "vyhlazeni_podpazi": 25
+  },
+  "kontroly": {
+   "vrcholu": 120319,
+   "hran": 360963,
+   "trojuhelniku": 240642,
+   "euler": -2,
+   "skorepin": 1,
+   "okrajove_hrany": 0,
+   "nemanifold_hrany": 0,
+   "nemanifold_vrcholy": 0,
+   "volne_vrcholy": 0,
+   "nespojite_normaly": 0,
+   "degenerovane": 0,
+   "protinajici_se_pary": 0,
+   "objem_cm3": 72.06963681972688,
+   "povrch_cm2": 182.6318915402463,
+   "rozmer_mm": [
+    52.59966257912011,
+    36.059367348525235,
+    153.13827271950495
+   ],
+   "z_min_mm": -2.6000000269990737,
+   "z_max_mm": 150.5382726925059,
+   "vodotesna": true,
+   "v_poradku": true
+  },
+  "vady": [],
+  "ocko": null,
+  "podstavec": {
+   "dosedaci_plocha_mm2": 1433.2,
+   "navrzena_plocha_mm2": 1495.2,
+   "v_poradku": true
+  },
+  "spodek": {
+   "zarovnano_vrcholu": 399,
+   "nejvetsi_odchylka_pred_mm": 0.0381,
+   "dosedaci_plocha_mm2": 1433.2,
+   "nejnizsi_bod_pod_rovinou_mm": 0.0
+  },
+  "stabilita": {
+   "teziste_mm": [
+    1.68,
+    1.92,
+    80.74
+   ],
+   "rezerva_mm": 15.44,
+   "stoji": true
+  },
+  "usazeni_na_zem_mm": -0.0,
+  "tloustka_mm": {
+   "p1": 1.662,
+   "p5": 3.509,
+   "median": 15.479,
+   "podil_pod_0_8": 0.0024,
+   "podil_pod_1_2": 0.0059,
+   "poznamka": "odhad paprskem z povrchu dovnitr; v ostrych koutech vychazi nizsi nez skutecnost"
+  },
+  "tloustka_oblasti_mm": {
+   "palec_L": {
+    "n": 1505,
+    "p10": 9.72,
+    "median": 28.8
+   },
+   "palec_P": {
+    "n": 1399,
+    "p10": 9.38,
+    "median": 25.79
+   },
+   "prsty_L": {
+    "n": 2585,
+    "p10": 22.91,
+    "median": 32.29
+   },
+   "prsty_P": {
+    "n": 2776,
+    "p10": 4.38,
+    "median": 30.46
+   },
+   "zapesti_L": {
+    "n": 824,
+    "p10": 24.67,
+    "median": 29.51
+   },
+   "zapesti_P": {
+    "n": 687,
+    "p10": 27.95,
+    "median": 30.8
+   },
+   "predlokti_L": {
+    "n": 5600,
+    "p10": 9.35,
+    "median": 19.95
+   },
+   "predlokti_P": {
+    "n": 5966,
+    "p10": 8.94,
+    "median": 25.01
+   },
+   "nadlokti_L": {
+    "n": 9526,
+    "p10": 8.85,
+    "median": 20.01
+   },
+   "nadlokti_P": {
+    "n": 9163,
+    "p10": 7.75,
+    "median": 18.98
+   },
+   "krk": {
+    "n": 5998,
+    "p10": 8.04,
+    "median": 23.27
+   },
+   "hlava": {
+    "n": 13783,
+    "p10": 2.72,
+    "median": 15.36
+   },
+   "stehno_L": {
+    "n": 8425,
+    "p10": 11.98,
+    "median": 16.21
+   },
+   "stehno_P": {
+    "n": 11434,
+    "p10": 11.28,
+    "median": 16.28
+   },
+   "berec_L": {
+    "n": 10809,
+    "p10": 8.63,
+    "median": 10.81
+   },
+   "berec_P": {
+    "n": 9710,
+    "p10": 8.41,
+    "median": 10.69
+   },
+   "chodidlo_L": {
+    "n": 5024,
+    "p10": 3.05,
+    "median": 7.9
+   },
+   "chodidlo_P": {
+    "n": 5119,
+    "p10": 3.08,
+    "median": 8.14
+   },
+   "trup": {
+    "n": 9986,
+    "p10": 14.01,
+    "median": 24.47
+   }
+  },
+  "vyhlazeni_podpazi": {
+   "vrcholu": 5010,
+   "nejvetsi_posun_mm": 3.34,
+   "sila_vlevo": 1.0,
+   "sila_vpravo": 1.0
+  },
+  "ruce_zmensene_v_poze": [
+   "Left",
+   "Right"
+  ],
+  "poznamka": "Soubor STL je posunuty tak, ze spodek lezi na z = 0; hodnoty z_min/z_max v teto zprave jsou v souradnicich postavy (podrazky na z = 0).",
+  "velikost_MB": 12.0
+ }
+}

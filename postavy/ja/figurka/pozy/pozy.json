@@ -1,0 +1,83 @@
+[
+ {
+  "nazev": "Palce nahoru",
+  "soubor": "palce_nahoru.json",
+  "tisk": [
+   "klicenka",
+   "figurka"
+  ]
+ },
+ {
+  "nazev": "Objetí (sám sebe)",
+  "soubor": "objeti.json",
+  "tisk": [
+   "klicenka",
+   "figurka"
+  ]
+ },
+ {
+  "nazev": "Objetí (někoho)",
+  "soubor": "objeti_nekoho.json",
+  "tisk": [
+   "figurka"
+  ]
+ },
+ {
+  "nazev": "Otevřená náruč",
+  "soubor": "otevrena_naruc.json",
+  "tisk": [
+   "figurka"
+  ]
+ },
+ {
+  "nazev": "Shaka (hang loose)",
+  "soubor": "shaka.json",
+  "tisk": [
+   "figurka"
+  ],
+  "parametry": {
+   "klicenka": {
+    "vyhlazeni_podpazi": 25
+   },
+   "figurka": {
+    "vyhlazeni_podpazi": 25
+   }
+  }
+ },
+ {
+  "nazev": "Ruce na pásku",
+  "soubor": "ruce_na_pasku.json",
+  "tisk": [
+   "klicenka",
+   "figurka"
+  ],
+  "parametry": {
+   "klicenka": {
+    "zesileni_mm": 0.0,
+    "vyhlazeni_podpazi": 25
+   },
+   "figurka": {
+    "zesileni_mm": 0.0,
+    "vyhlazeni_podpazi": 25
+   }
+  }
+ },
+ {
+  "nazev": "Chill guy",
+  "soubor": "chill_guy.json",
+  "tisk": [
+   "klicenka",
+   "figurka"
+  ],
+  "parametry": {
+   "klicenka": {
+    "zesileni_mm": 0.0,
+    "vyhlazeni_podpazi": 25
+   },
+   "figurka": {
+    "zesileni_mm": 0.0,
+    "vyhlazeni_podpazi": 25
+   }
+  }
+ }
+]

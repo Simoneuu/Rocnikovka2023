@@ -1,0 +1,551 @@
+{
+  "soubor": "figurka_ruce_na_pasku_150mm.stl",
+  "verze_skriptu": "1.0",
+  "parametry": {
+    "vyska": 150.0,
+    "ocko": false,
+    "ocko_dira": null,
+    "ocko_tl": null,
+    "podstavec": true,
+    "podstavec_tl": 3.0,
+    "rez": 0.25,
+    "zapusteni": 0.3,
+    "rig": null,
+    "voxel": 0.2
+  },
+  "limity": {
+    "z_min_tol_mm": 0.001,
+    "tol_dira_mm": 0.25,
+    "min_stena_mm": 0.8,
+    "kriticka_stena_mm": 0.4,
+    "min_prurez_spojeni_mm2": 5.0,
+    "rovinnost_spodku_mm": 0.03,
+    "objem_voxel_vs_sit_procent": 1.0,
+    "meritko_tol_procent": 0.3,
+    "rotace_tol_deg": 0.3,
+    "tol_vyska_mm": 1.5
+  },
+  "verdikt": "OK",
+  "selhalo": [],
+  "neovereno": [
+    "rig",
+    "podpery"
+  ],
+  "upozorneni": [
+    "mala stabilita: model se prevrati pri naklonu o 11.5 stupne (teziste 80.4 mm vysoko, rezerva 16.29 mm)",
+    "6 oblasti tencich nez 0.80 mm (celkem 8.54 mm3) - viz kontroly.tloustka.oblasti"
+  ],
+  "kontroly": {
+    "soubor": {
+      "velikost_B": 12132084,
+      "format": "binarni",
+      "trojuhelniku": 242640,
+      "atributy_nenulove": 0,
+      "hlavicka": "Simon figurka - jednotky mm",
+      "konecne_souradnice": true,
+      "ok": true,
+      "normaly_v_souboru_opacne": 0,
+      "normaly_v_souboru_odchylka_nad_5deg": 0,
+      "normaly_v_souboru_nulove": 0
+    },
+    "jednotky_poloha": {
+      "bbox_min": [
+        -22.7252,
+        -20.8873,
+        0.0
+      ],
+      "bbox_max": [
+        26.6901,
+        18.415,
+        152.4991
+      ],
+      "rozmer": [
+        49.4153,
+        39.3024,
+        152.4991
+      ],
+      "z_min": 0.0,
+      "stred_xy": [
+        1.982,
+        -1.236
+      ],
+      "z_min_je_nula": true,
+      "rozmer_odpovida_mm": true,
+      "ok": true,
+      "posun_kotniku_vuci_chodidlum_v_Y_mm": 4.804,
+      "predek_je_minus_Y_odhad": true
+    },
+    "sit": {
+      "hran": 363960,
+      "okrajove_hrany": 0,
+      "nemanifold_hrany": 0,
+      "nekonzistentni_hrany": 0,
+      "hrany_s_opakovanym_vrcholem": 0,
+      "skorepin": 1,
+      "nemanifold_vrcholy": 0,
+      "nepouzite_vrcholy": 0,
+      "euler": -16,
+      "objemy_skorepin": [
+        71943.26868120107
+      ],
+      "dutiny_skorepiny": 0,
+      "objem": 71943.26868120082,
+      "teziste": [
+        1.6004149510824506,
+        1.0635906128893018,
+        80.40111296159733
+      ],
+      "povrch": 18324.308568240092,
+      "plocha_min": 0.0004004194915521195,
+      "hrana_min": 0.021029158261362375,
+      "hrana_max": 47.77259545401034,
+      "hrana_median": 0.3607868862398843,
+      "degenerovane_nulova_plocha": 0,
+      "degenerovane_vyska_pod_1e-4": 0,
+      "opakovany_vrchol_v_plose": 0,
+      "duplicitni_plochy": 0,
+      "prehyby_pres_170deg": 0,
+      "prehyby_pres_179deg": 0,
+      "vrcholu": 121304,
+      "trojuhelniku": 242640,
+      "rod": 9,
+      "trimesh": {
+        "verze": "5.2.6",
+        "is_watertight": true,
+        "is_winding_consistent": true,
+        "is_volume": true,
+        "objem": 71943.26868120082,
+        "euler": -16,
+        "teles": 1
+      },
+      "manifold3d": {
+        "verze": "4.0.0",
+        "status": "No error",
+        "trojuhelniku": 242640,
+        "objem": 71943.26868120083,
+        "rod": 9,
+        "povrch": 18324.308568240092,
+        "zahozenych_trojuhelniku": 0
+      },
+      "podminky": {
+        "uzavrena": true,
+        "manifold_hrany": true,
+        "manifold_vrcholy": true,
+        "konzistentni_orientace": true,
+        "jedno_teleso": true,
+        "kladny_objem": true,
+        "bez_degenerovanych": true,
+        "bez_duplicit": true,
+        "bez_prehybu": true,
+        "trimesh_vodotesna": true,
+        "manifold3d_prijal": true
+      },
+      "ok": true
+    },
+    "samopruniky": {
+      "pocet": 0,
+      "koplanarni": 0,
+      "dotyky": 0,
+      "kandidatu": 1590076,
+      "nejistych_presne": 0,
+      "priklady": [],
+      "cas_s": 7.72,
+      "ok": true
+    },
+    "objem_voxely": {
+      "voxel_mm": 0.2,
+      "mrizka": [
+        254,
+        203,
+        769
+      ],
+      "objem_voxely": 71947.288,
+      "objem_sit": 71943.269,
+      "rozdil_procent": 0.0056,
+      "ovinuti_max": 1,
+      "ovinuti_min": 0,
+      "neuzavrene_sloupce": 0,
+      "objem_dvojiteho_prekryti_mm3": 0.0,
+      "objem_zaporneho_ovinuti_mm3": 0.0,
+      "voxelove_dutiny": 0,
+      "voxelove_dutiny_objem_mm3": 0.0,
+      "ok": true
+    },
+    "rig": {
+      "ok": null,
+      "poznamka": "nezadano --rig: meritko vuci skenu, zrcadleni a smer predku nejsou overeny primym porovnanim"
+    },
+    "podstavec": {
+      "z_min": 0.0,
+      "z_max": 152.4990692138672,
+      "dosedaci_plocha_mm2": 1433.022,
+      "spodek_rozptyl_z_mm": 0.05528,
+      "spodek_rozptyl_z_bez_0_1proc_plochy_mm": 0.0,
+      "spodek_rovina_z_mm": 0.0,
+      "spodek_plocha_dolu_mm2": 1433.637,
+      "spodek_podil_plochy_do_5um_od_roviny": 0.9996,
+      "spodek_plocha_mimo_toleranci_mm2": 0.6147,
+      "pudorys_u_spodku_mm2": 1458.439,
+      "pudorys_casti": 1,
+      "pudorys_bbox_mm": [
+        48.933,
+        35.501
+      ],
+      "dosedaci_podil_pudorysu": 0.9826,
+      "stabilita_rezerva_mm": 16.291,
+      "teziste_vyska_mm": 80.401,
+      "uhel_prevrzeni_deg": 11.5,
+      "horni_plocha_desky_mm2": 978.434,
+      "horni_plocha_rozptyl_z_mm": 0.07686,
+      "deska_nalezena": true,
+      "deska_tloustka_mm": 2.9998,
+      "deska_obrys_casti": 1,
+      "deska_plocha_mm2": 1495.11,
+      "deska_bbox_mm": [
+        49.415,
+        36.06
+      ],
+      "deska_stred_xy": [
+        1.982,
+        0.384
+      ],
+      "deska_konvexnost": 1.0,
+      "deska_pocet_der": 0,
+      "deska_plnost_obdelniku": 0.839,
+      "nad_deskou": [
+        {
+          "vyska_nad_deskou_mm": 0.15,
+          "casti": 2,
+          "plochy_mm2": [
+            182.429,
+            179.23
+          ],
+          "stredy_xy": [
+            [
+              15.0,
+              1.34
+            ],
+            [
+              -12.41,
+              -0.49
+            ]
+          ]
+        },
+        {
+          "vyska_nad_deskou_mm": 0.75,
+          "casti": 2,
+          "plochy_mm2": [
+            170.018,
+            168.138
+          ],
+          "stredy_xy": [
+            [
+              14.91,
+              1.39
+            ],
+            [
+              -12.4,
+              -0.51
+            ]
+          ]
+        },
+        {
+          "vyska_nad_deskou_mm": 1.5,
+          "casti": 2,
+          "plochy_mm2": [
+            167.914,
+            166.995
+          ],
+          "stredy_xy": [
+            [
+              14.79,
+              1.57
+            ],
+            [
+              -12.29,
+              -0.4
+            ]
+          ]
+        },
+        {
+          "vyska_nad_deskou_mm": 2.5,
+          "casti": 2,
+          "plochy_mm2": [
+            155.985,
+            154.179
+          ],
+          "stredy_xy": [
+            [
+              14.19,
+              2.14
+            ],
+            [
+              -11.72,
+              0.22
+            ]
+          ]
+        }
+      ],
+      "chodidel_srostlych_s_deskou": 2,
+      "plocha_srustu_mm2": 361.658,
+      "presah_chodidel_pres_desku_mm2": 0.0,
+      "nejmensi_okraj_desky_kolem_chodidel_mm": 4.762,
+      "deska_plocha_pod_horni_hranou_mm2": 1409.325,
+      "deska_tloustka_pozadovana_mm": 3.0,
+      "deska_tloustka_odchylka_mm": -0.0002,
+      "podminky": {
+        "spodek_rovny": true,
+        "dosedaci_plocha": true,
+        "deska_nalezena": true,
+        "deska_jeden_obrys_bez_der": true,
+        "deska_konvexni": true,
+        "chodidla_srostla": true,
+        "chodidla_nepresahuji": true,
+        "dosedaci_plocha_vetsina_pudorysu": true,
+        "stoji": true,
+        "deska_tloustka": true
+      },
+      "ok": true,
+      "nejslabsi_vrstva": {
+        "z": 17.0,
+        "plocha_mm2": 142.727
+      }
+    },
+    "vyska": {
+      "pozadovana_vyska_mm": 150.0,
+      "rez_podlahy_mm": 0.25,
+      "celkova_vyska_stl_mm": 152.4991,
+      "rovina_podrazek_z": 2.8498,
+      "temeno_z_odhad": 152.4991,
+      "zpusob": "nejvyssi bod modelu",
+      "vyska_postavy_odhad_mm": 149.8993,
+      "odchylka_mm": -0.1007,
+      "ok": true,
+      "poznamka": "plati pro pozu se vzprimenou hlavou jako nejvyssim bodem; jinak pouzijte --rig nebo --vyska-kontrola 0"
+    },
+    "tloustka": {
+      "voxel_mm": 0.2,
+      "presnost_mm": 0.2,
+      "objem_mm3": 71947.288,
+      "tridy": [
+        {
+          "prumer_mm": 0.4,
+          "objem_tenci_mm3": 0.264
+        },
+        {
+          "prumer_mm": 0.6,
+          "objem_tenci_mm3": 1.448
+        },
+        {
+          "prumer_mm": 0.8,
+          "objem_tenci_mm3": 10.096
+        },
+        {
+          "prumer_mm": 1.0,
+          "objem_tenci_mm3": 17.048
+        },
+        {
+          "prumer_mm": 1.2,
+          "objem_tenci_mm3": 29.616
+        }
+      ],
+      "krcky": {
+        "0.40": {
+          "pocet_oddelenych_casti": 0,
+          "vyznamne": []
+        },
+        "0.60": {
+          "pocet_oddelenych_casti": 0,
+          "vyznamne": []
+        },
+        "0.80": {
+          "pocet_oddelenych_casti": 1,
+          "vyznamne": [
+            {
+              "objem_jadra_mm3": 0.056,
+              "stred": [
+                -10.28,
+                -8.19,
+                110.04
+              ],
+              "cast_tela": null
+            }
+          ]
+        },
+        "1.00": {
+          "pocet_oddelenych_casti": 3,
+          "vyznamne": []
+        },
+        "1.20": {
+          "pocet_oddelenych_casti": 0,
+          "vyznamne": []
+        }
+      },
+      "pocet_oblasti_pod_min_stenou": 6,
+      "objem_pod_min_stenou_mm3": 8.536,
+      "oblasti": [
+        {
+          "objem_mm3": 4.36,
+          "tloustka_pod_mm": 0.8,
+          "vycniva_mm": 1.497,
+          "stred": [
+            -10.1,
+            -8.27,
+            106.95
+          ],
+          "rozmer": [
+            2.0,
+            1.2,
+            6.6
+          ],
+          "cast_tela": null,
+          "vyska_podil": 0.701
+        },
+        {
+          "objem_mm3": 1.56,
+          "tloustka_pod_mm": 0.8,
+          "vycniva_mm": 1.07,
+          "stred": [
+            11.12,
+            -0.79,
+            138.36
+          ],
+          "rozmer": [
+            1.4,
+            1.4,
+            4.2
+          ],
+          "cast_tela": null,
+          "vyska_podil": 0.907
+        },
+        {
+          "objem_mm3": 1.24,
+          "tloustka_pod_mm": 0.8,
+          "vycniva_mm": 0.911,
+          "stred": [
+            -4.4,
+            -1.02,
+            139.86
+          ],
+          "rozmer": [
+            1.0,
+            1.6,
+            4.0
+          ],
+          "cast_tela": null,
+          "vyska_podil": 0.917
+        },
+        {
+          "objem_mm3": 0.76,
+          "tloustka_pod_mm": 0.8,
+          "vycniva_mm": 0.783,
+          "stred": [
+            -10.69,
+            -8.02,
+            111.65
+          ],
+          "rozmer": [
+            1.2,
+            1.2,
+            1.8
+          ],
+          "cast_tela": null,
+          "vyska_podil": 0.732
+        },
+        {
+          "objem_mm3": 0.352,
+          "tloustka_pod_mm": 0.8,
+          "vycniva_mm": 0.677,
+          "stred": [
+            6.33,
+            -12.37,
+            75.69
+          ],
+          "rozmer": [
+            1.0,
+            1.2,
+            1.4
+          ],
+          "cast_tela": null,
+          "vyska_podil": 0.496
+        },
+        {
+          "objem_mm3": 0.264,
+          "tloustka_pod_mm": 0.8,
+          "vycniva_mm": 0.58,
+          "stred": [
+            4.22,
+            -9.87,
+            118.51
+          ],
+          "rozmer": [
+            1.0,
+            1.0,
+            1.8
+          ],
+          "cast_tela": null,
+          "vyska_podil": 0.777
+        }
+      ],
+      "cas_s": 121.1,
+      "pocet_oblasti_pod_kritickou_stenou_vcetne_tolerovanych": 0,
+      "tolerovany_objem_jedne_oblasti_mm3": 0.0,
+      "pocet_oblasti_pod_kritickou_stenou": 0,
+      "objem_pod_kritickou_stenou_mm3": 0.0,
+      "casti_drzici_jen_pres_krcek_pod_min_stenou": 0,
+      "ok": true,
+      "poznamka": "tloustka < d = oblast, kam se nevejde koule o prumeru d; presnost +- 1 voxel"
+    },
+    "podpery": {
+      "ok": null,
+      "pocet_mist_zacinajicich_ve_vzduchu": 6,
+      "mista": [
+        {
+          "z": 74.9,
+          "x": 3.86,
+          "y": -12.96,
+          "plocha_mm2": 0.28,
+          "cast_tela": null
+        },
+        {
+          "z": 75.3,
+          "x": 6.15,
+          "y": -12.32,
+          "plocha_mm2": 0.36,
+          "cast_tela": null
+        },
+        {
+          "z": 75.9,
+          "x": 1.31,
+          "y": -12.72,
+          "plocha_mm2": 0.12,
+          "cast_tela": null
+        },
+        {
+          "z": 76.9,
+          "x": 7.45,
+          "y": -12.52,
+          "plocha_mm2": 0.64,
+          "cast_tela": null
+        },
+        {
+          "z": 82.7,
+          "x": 11.27,
+          "y": -12.84,
+          "plocha_mm2": 0.88,
+          "cast_tela": null
+        },
+        {
+          "z": 84.7,
+          "x": -10.4,
+          "y": -12.61,
+          "plocha_mm2": 0.32,
+          "cast_tela": null
+        }
+      ],
+      "poznamka": "informativni: mista, kde vrstva zacina bez opory pod sebou (pri tisku nastojato potrebuji podpery)"
+    }
+  },
+  "cas_s": 134.3,
+  "sha1_stl": "9f78bbf0f67a94d29d056fbc9561c775f2821a26"
+}
